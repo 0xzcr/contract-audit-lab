@@ -1,0 +1,4 @@
+truffle
+@openzeppelin/contracts
+solc
+dotenv
